@@ -1,0 +1,564 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualStudio\\WorkingSpace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\adminui\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\adminui\\room management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\room management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\adminui\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\adminui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\bookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\bookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\room management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\room management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\kasirui\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasirui\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\kasir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\admincs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\admincs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\pelangganui\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\pelangganui\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\kasir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\kasirui\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasirui\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\kasirui\\showspaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasirui\\showspaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\pelanggan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\pelanggan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|D:\\VisualStudio\\WorkingSpace\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\pelanggan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\pelanggan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\bookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\bookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\admincs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\admincs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\kasirui\\showspaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasirui\\showspaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\adminui\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\adminui\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\kasirui\\showspaces.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\kasirui\\showspaces.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\workingspace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:workingspace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|d:\\visualstudio\\workingspace\\data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FFD790-CE36-4370-A5D7-1C13A51E1A4E}|WorkingSpace.csproj|solutionrelative:data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 504,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cde3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Report.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Report.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Report.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Report.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\Report.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:07:47.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room Management.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Room Management.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Room Management.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Room Management.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\Room Management.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T03:59:55.242Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingManagement.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\BookingManagement.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\BookingManagement.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\BookingManagement.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\BookingManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T03:10:38.492Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Dashboard.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T02:33:28.074Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Management.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Management.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Management.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Management.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\Management.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T02:33:35.832Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Report.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Report.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Report.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Report.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\Report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T02:33:40.194Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Room Management.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Room Management.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Room Management.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Room Management.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\Room Management.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:22:41.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Dashboard.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Dashboard.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:15:49.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\BookingForm.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\BookingForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\BookingForm.cs [Design]",
+              "RelativeToolTip": "Forms\\KasirUI\\BookingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:15:34.78Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:21:28.227Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Kasir.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\Kasir.cs",
+              "RelativeDocumentMoniker": "Forms\\Kasir.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\Kasir.cs [Design]",
+              "RelativeToolTip": "Forms\\Kasir.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:28:47.032Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminCS.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminCS.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminCS.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminCS.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminCS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:28:42.473Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QrCode.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\PelangganUI\\QrCode.cs",
+              "RelativeDocumentMoniker": "Forms\\PelangganUI\\QrCode.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\PelangganUI\\QrCode.cs [Design]",
+              "RelativeToolTip": "Forms\\PelangganUI\\QrCode.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:42:16.376Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kasir.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\Kasir.cs",
+              "RelativeDocumentMoniker": "Forms\\Kasir.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\Kasir.cs",
+              "RelativeToolTip": "Forms\\Kasir.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwFAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:08:51.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:27:09.6Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookingForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\BookingForm.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\BookingForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\BookingForm.cs",
+              "RelativeToolTip": "Forms\\KasirUI\\BookingForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:15:53.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ShowSpaces.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\ShowSpaces.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.cs [Design]",
+              "RelativeToolTip": "Forms\\KasirUI\\ShowSpaces.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:13:59.968Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pelanggan.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\Pelanggan.cs",
+              "RelativeDocumentMoniker": "Forms\\Pelanggan.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\Pelanggan.cs [Design]",
+              "RelativeToolTip": "Forms\\Pelanggan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:28:52.434Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Forms\\RegisterForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "Forms\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:29:25.736Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Forms\\MainForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwDEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:27:11.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Pelanggan.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\Pelanggan.cs",
+              "RelativeDocumentMoniker": "Forms\\Pelanggan.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\Pelanggan.cs",
+              "RelativeToolTip": "Forms\\Pelanggan.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAwIcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:28:53.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookingManagement.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\BookingManagement.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\BookingManagement.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\BookingManagement.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\BookingManagement.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwFMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T03:16:06.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminCS.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminCS.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminCS.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminCS.cs",
+              "RelativeToolTip": "Forms\\AdminCS.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T02:30:08.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShowSpaces.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\ShowSpaces.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.cs",
+              "RelativeToolTip": "Forms\\KasirUI\\ShowSpaces.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAhwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:18:14.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Management.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Management.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\Management.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\AdminUI\\Management.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\Management.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAewDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:32:01.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShowSpaces.resx",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.resx",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\ShowSpaces.resx",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\KasirUI\\ShowSpaces.resx",
+              "RelativeToolTip": "Forms\\KasirUI\\ShowSpaces.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-02T07:14:03.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Forms\\RegisterForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\RegisterForm.cs",
+              "RelativeToolTip": "Forms\\RegisterForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:32:31.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DataConnection.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Data\\DataConnection.cs",
+              "RelativeDocumentMoniker": "Data\\DataConnection.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Data\\DataConnection.cs",
+              "RelativeToolTip": "Data\\DataConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:20:46.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "Forms\\LoginForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:25:24.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-02T03:54:12.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WorkingSpace",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\WorkingSpace.csproj",
+              "RelativeDocumentMoniker": "WorkingSpace.csproj",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\WorkingSpace.csproj",
+              "RelativeToolTip": "WorkingSpace.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T03:53:48.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:21:28.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\WorkingSpace\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\VisualStudio\\WorkingSpace\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T01:21:13.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

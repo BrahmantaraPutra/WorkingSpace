@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\AdminCS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\BookingManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\Dashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\Management.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\Room Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Kasir.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\KasirUI\BookingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\KasirUI\ShowSpaces.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Pelanggan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\PelangganUI\QrCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
